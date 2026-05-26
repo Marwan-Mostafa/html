@@ -77,11 +77,11 @@ function toggleTheme() {
     body.classList.remove("bg-gray-100", "text-gray-900");
     body.classList.add("bg-gray-900", "text-gray");
 
-    // زرار
+    
     followBtn.classList.remove("bg-indigo-600", "hover:bg-indigo-700");
-    followBtn.classList.add("bg-blue-500", "hover:bg-blue-200");
+    followBtn.classList.add("bg-blue-500", "hover:bg-blue-900");
 
-    // Avatar border / glow effect
+    
     avatarWrapper.classList.remove("border-white");
     avatarWrapper.classList.add("border-blue-400", "shadow-lg", "shadow-blue-500/40");
 
